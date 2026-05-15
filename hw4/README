@@ -1,0 +1,15 @@
+CSCI 5512 Artificial Intelligence 2
+Brandon Hawfitch 5182279
+hawfi004@umn.edu
+Homework 4
+
+The individual files can be ran by invoking them via the command line using a version of Python 3.10+
+
+taxi_sarsa and taxi_qlearning are invoked with parameters epsilon, alpha, and gamma. These parameters control the exploration factor, the learning rate, and discount factor respectively.
+
+The taxi reinforcement learning files utilize behavior available in common.py, which contains many of the fundamental components required for this assignment
+
+Notes on behavior:
+I included multiple targetable pairs for the godfather algorithm. This means that in situations with multiple responses to an opponent’s favorable action, it will randomly select from amongst its potential corresponding actions. This has the effect of making the agent more forgiving in general, as it will accept a variety of different actions from its opponent that may be potentially part of a targetable pair.
+The tit-for-tat agent utilizes a random initial move at the beginning of a game, before beginning its copycat behavior.
+These factors together produce interesting behavior at points, as it can cause a tit-for-tat cycle similar to if two tit-for-tats agents were to play against each other. For instance, in the coordination game, if the tit-for-tat agent randomly selects 0 as its first move, and the godfather agent selects 1, they will continue swapping actions back and forth throughout the remainder of the game, producing an average value of 1 for both players.
